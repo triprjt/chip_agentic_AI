@@ -1,0 +1,17 @@
+[project]
+name = "langgraph-keyword-search"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "langgraph>=1,<2",
+  "langchain-openai>=1,<2",
+  "pypdf>=5,<8",
+  "python-dotenv>=1,<2",
+  "streamlit>=1.67,<2",
+  "arize-phoenix>=22,<23",
+  "arize-phoenix-otel>=0.17,<1",
+  "openinference-instrumentation-langchain>=0.1.90,<1",
+  "openinference-instrumentation-openai>=0.1.77,<1",
+  "rank-bm25>=0.2.2,<1",
+  "sqlite-vec>=0.1.6,<1",
+]

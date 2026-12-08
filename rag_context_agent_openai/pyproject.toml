@@ -1,0 +1,11 @@
+[project]
+name = "rag-agents-lab"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["openai>=2,<3", "pypdf>=5,<8", "python-dotenv>=1,<2", "tiktoken>=0.8,<1", "langsmith>=0.4,<1"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
